@@ -57,7 +57,7 @@ You are operating under the AI Project System governance framework.
 
 **Full spec:** [P1-M1-E1.1__spec__run-mode-decision-and-stand-up.md](https://github.com/panchew/voicebox/blob/milestone/M1/docs/phases/P1-M1-E1.1__spec__run-mode-decision-and-stand-up.md)
 
-**Commit:** *(fill in at commit time — the commit hash on `milestone/M1` where this spec was finalized)*
+**Commit:** `493f8f7`
 
 ### Prerequisite Verification (do this first)
 
