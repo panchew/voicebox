@@ -1,0 +1,7 @@
+governance:
+  source: https://github.com/panchew/ai-project-system
+  version: "7.0.0"
+  ref: v7.0.0
+project:
+  name: voicebox
+  description: "The open-source AI voice studio — local voice cloning, speech generation, dictation (cloned from jamiepine/voicebox)"
